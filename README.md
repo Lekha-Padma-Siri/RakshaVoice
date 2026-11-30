@@ -168,6 +168,7 @@ RakshaVoice is currently under active development.
 To make personal safety assistance more accessible through natural voice interaction, reliable location sharing, and connectivity-aware emergency communication.
 
 **RakshaVoice — Speak. Connect. Stay Safer.**
-<img width="1920" height="1080" alt="Screenshot (174)" src="https://github.com/user-attachments/assets/65e1da90-ac6b-47e5-bd93-c60f8dfc7ed8" />
+<img width="1920" height="1009" alt="Screenshot (174)" src="https://github.com/user-attachments/assets/c8cd9cfa-9ff8-4054-b229-f39686b85c50" />
+
 <img width="1920" height="1000" alt="Screenshot (171)" src="https://github.com/user-attachments/assets/587f70a2-798a-45f8-940a-f037a9afb7c8" />
 
